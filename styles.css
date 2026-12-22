@@ -523,19 +523,19 @@ input[type="radio"] {
     color: #fff;
 }
 .slide1 {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.25)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXNYo360nft8uP4EO8oqX5_y4_AmU7QCrA4cJ9o5Yy5w&s=10");
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.25)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCeOarlsdj8KSKovzo2msQRMOrkjmxLq__3RhwwpDXaA&s=10");
 }
 .slide2 {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.25)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH8ozSqCnG3D90XJYyrjcWDaR2KT4nTMPxv353phc_xQ&s=10");
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.25)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMXPGlFMiazy2GiT1YQxjyhyLL_onm9UIQa4M0AM9w5w&s=10");
 }
 .slide3 {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.25)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx-T2XDoGP1TRPSUO_FJSFJKnPmuBe3wKy-1m5HPZ2NA&s=10");
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.25)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGoMngm62LGG7m5rKUx01rlia_m0HKDM9655THlPalrw&s=10");
 }
 .slide4 {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.25)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJbsVn8mkJIIuMQqHe3RejOR9vQ5lom2E_WkNzOM4TWQ&s=10");
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.25)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_Na-fbXGxXPEwSpQFijD6EPoUfepBp0DS2Thhw9g93Q&s=10");
 }
 .slide5 {
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.25)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXNYo360nft8uP4EO8oqX5_y4_AmU7QCrA4cJ9o5Yy5w&s=10");
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.25)), url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBTQfxwqxry5fJVjIUcUy4jjtvkmFPFPPjV6RaxVnuIw&s=10");
 }
 #s1:checked ~ .slides .slide1,
 #s2:checked ~ .slides .slide2,
